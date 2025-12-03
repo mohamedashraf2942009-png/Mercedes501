@@ -336,7 +336,7 @@ input, select, textarea {
     }
 }
 
-@media (max-width: 450px) {
+@media (max-width: 768 px) {
     .main h2 span {
         font-size: 1.5em;
     }
@@ -344,4 +344,5 @@ input, select, textarea {
     .navigation a {
         font-size: 0.9em;
         padding: 0 5px;
+
     }
